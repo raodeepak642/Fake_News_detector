@@ -1,0 +1,7 @@
+
+BSSID, First time seen, Last time seen, channel, Speed, Privacy, Cipher, Authentication, Power, # beacons, # IV, LAN IP, ID-length, ESSID, Key
+22:1A:29:BB:E1:CE, 2026-03-11 07:43:08, 2026-03-11 07:46:03,  6, 130, WPA2, CCMP, PSK, -38,       66,        0,   0.  0.  0.  0,  13, Deepak Iphone, 
+
+Station MAC, First time seen, Last time seen, Power, # packets, BSSID, Probed ESSIDs
+1A:AF:6D:4D:8E:21, 2026-03-11 07:45:49, 2026-03-11 07:45:49, -64,        1, 22:1A:29:BB:E1:CE,
+
